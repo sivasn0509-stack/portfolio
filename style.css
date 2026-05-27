@@ -1,0 +1,42 @@
+.hi{
+  display: flex;
+  gap: 5px;
+  justify-content:left;
+  text-decoration-color: rgb(119, 190, 196);
+  
+}
+.demo{
+  display: flex;
+  column-gap: 10px;
+}
+.my{
+  display: flex;
+  gap: 900px;
+  text-decoration-color: rgb(71, 182, 7);
+}
+.am{
+
+  display: flex;
+
+  flex-direction:row
+
+}
+.and{
+  display: flex;
+  gap: 100px;
+}
+.rat{
+  display: flex;
+  gap:300px;
+  margin-left: 200px;
+
+}
+.ant{
+  background-color: rgb(5, 19, 102);
+}
+i{
+background-color: red;
+gap: 25px;
+border:2px;
+border-radius: 200px;
+}
